@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>XTranslator — Translate anything on your Mac screen</title>
+  <meta name="description" content="Drag over any part of your Mac screen or select text. XTranslator recognizes it and translates it on-device. Free, private, no account.">
+  <meta name="theme-color" content="#1f6feb">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="canonical" href="https://xtranslator.taivt.me/">
+  <meta property="og:title" content="XTranslator — Translate anything on your Mac screen">
+  <meta property="og:description" content="On-device screen and selection translator for macOS. Free and private.">
+  <meta property="og:image" content="https://xtranslator.taivt.me/assets/poster.jpg">
+  <meta property="og:url" content="https://xtranslator.taivt.me/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+  </div>
+
+  <header class="nav glass">
+    <a class="brand" href="#top" aria-label="XTranslator">
+      <img src="assets/icon.png" alt="" width="32" height="32"> XTranslator
+    </a>
+    <nav aria-label="Sections">
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
+    </nav>
+    <label class="lang">
+      <span class="visually-hidden" data-i18n="lang.label">Language</span>
+      <select id="lang" aria-label="Language"></select>
+    </label>
+    <a class="pill small primary" data-download href="https://github.com/thanhtaivtt/xtranslator/releases/latest" data-i18n="nav.download">Download</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-icon" src="assets/icon.png" alt="XTranslator icon" width="140" height="140">
+      <h1 data-i18n="hero.title">Translate anything on your Mac screen</h1>
+      <p class="lead" data-i18n="hero.lead">Drag over any part of the screen or select text. XTranslator reads it and translates it right on your Mac. Free, private, no account.</p>
+      <div class="actions">
+        <a class="pill primary" data-download href="https://github.com/thanhtaivtt/xtranslator/releases/latest" data-i18n="hero.download">Download for macOS</a>
+        <a class="pill" href="#demo" data-i18n="hero.watch">Watch the demo</a>
+      </div>
+      <p class="req" data-i18n="hero.req">macOS 15 or later · Apple silicon and Intel</p>
+    </section>
+
+    <section id="demo" class="demo">
+      <div class="glass frame">
+        <video controls playsinline preload="metadata" poster="assets/poster.jpg" data-i18n-attr="aria-label:video.label" aria-label="XTranslator demo video">
+          <source src="assets/xtranslator-intro.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2 data-i18n="feat.title">Everything happens on your Mac</h2>
+      <div class="grid">
+        <article class="glass card"><div class="ico" aria-hidden="true">⌖</div><h3 data-i18n="f1.t">Capture &amp; translate</h3><p data-i18n="f1.d">Press {capture} and drag over any text: in images, videos, apps or games.</p></article>
+        <article class="glass card"><div class="ico" aria-hidden="true">✎</div><h3 data-i18n="f2.t">Translate a selection</h3><p data-i18n="f2.d">Select text in any app and press {selection}. The translation appears right next to it.</p></article>
+        <article class="glass card"><div class="ico" aria-hidden="true">♪</div><h3 data-i18n="f3.t">Read aloud</h3><p data-i18n="f3.d">Listen to the translation or the original with the voices built into macOS.</p></article>
+        <article class="glass card"><div class="ico" aria-hidden="true">◎</div><h3 data-i18n="f4.t">Private by design</h3><p data-i18n="f4.d">Text recognition, translation and speech run on-device. Nothing is sent to a server.</p></article>
+        <article class="glass card"><div class="ico" aria-hidden="true">文</div><h3 data-i18n="f5.t">20 languages</h3><p data-i18n="f5.d">Vietnamese, English, Japanese, Chinese, Korean, French, German, Spanish and more, with automatic detection.</p></article>
+        <article class="glass card"><div class="ico" aria-hidden="true">⌘</div><h3 data-i18n="f6.t">Out of your way</h3><p data-i18n="f6.d">Lives in the menu bar. One click to copy, Esc to close.</p></article>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2 data-i18n="how.title">Get started in a minute</h2>
+      <ol class="steps">
+        <li class="glass card"><span class="num">1</span><h3 data-i18n="s1.t">Download and open</h3><p data-i18n="s1.d">Open the DMG, drag XTranslator to Applications and launch it. It lives in the menu bar.</p></li>
+        <li class="glass card"><span class="num">2</span><h3 data-i18n="s2.t">Allow two permissions</h3><p data-i18n="s2.d">Screen Recording to read what you capture, Accessibility to read selected text.</p></li>
+        <li class="glass card"><span class="num">3</span><h3 data-i18n="s3.t">Press a shortcut</h3><p data-i18n="s3.d">{capture} to capture a region, {selection} to translate a selection. Change them in Settings.</p></li>
+      </ol>
+    </section>
+
+    <section class="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title" data-i18n="gallery.title">See it in action</h2>
+      <div class="shots">
+        <figure class="glass shot wide"><img src="assets/04-translate-selection.jpg" alt="" loading="lazy" data-i18n-attr="alt:alt.selection"></figure>
+        <figure class="glass shot"><img src="assets/02-result-panel.jpg" alt="" loading="lazy" data-i18n-attr="alt:alt.panel"></figure>
+        <figure class="glass shot"><img src="assets/06-settings.jpg" alt="" loading="lazy" data-i18n-attr="alt:alt.settings"></figure>
+        <figure class="glass shot"><img src="assets/07-permissions.jpg" alt="" loading="lazy" data-i18n-attr="alt:alt.permissions"></figure>
+      </div>
+    </section>
+
+    <section id="privacy" class="glass privacy">
+      <h2 data-i18n="privacy.title">Your text stays on your Mac</h2>
+      <p data-i18n="privacy.d">XTranslator uses Apple's Vision and Translation frameworks, which run locally. There's no account, no analytics and no tracking.</p>
+    </section>
+
+    <section class="cta">
+      <h2 data-i18n="cta.title">Free. Private. On-device.</h2>
+      <a class="pill primary big" data-download href="https://github.com/thanhtaivtt/xtranslator/releases/latest" data-i18n="cta.download">Download XTranslator</a>
+      <p class="req" data-i18n="hero.req">macOS 15 or later · Apple silicon and Intel</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Thanh Tai Vu</span>
+    <a href="https://github.com/thanhtaivtt/xtranslator/releases" data-i18n="footer.notes">Release notes</a>
+    <a href="https://github.com/thanhtaivtt/xtranslator/issues" data-i18n="footer.issues">Report an issue</a>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
